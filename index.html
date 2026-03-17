@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ouazzani Bikers - Location de motos à Fès</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:#0b0b0b;
+color:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+background:#111;
+position:sticky;
+top:0;
+}
+
+.logo{
+color:#e50914;
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+}
+
+.hero{
+height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1558980664-10e7170f4f89');
+background-size:cover;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.btn{
+background:#e50914;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:6px;
+cursor:pointer;
+}
+
+.section{
+padding:60px 10%;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#151515;
+border-radius:10px;
+overflow:hidden;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+}
+
+.card img{
+width:100%;
+height:550px;
+object-fit:cover;
+}
+
+.card-content{
+padding:15px;
+}
+
+.price{
+color:#e50914;
+font-weight:bold;
+}
+
+footer{
+background:#111;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Ouazzani Bikers</div>
+
+<nav>
+<a href="#home">Accueil</a>
+<a href="#motos">Motos</a>
+<a href="#about">À propos</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+
+<h1>Location de motos à Fès</h1>
+<p>Découvrez la ville avec style grâce à Ouazzani Bikers</p>
+<button class="btn">Voir les motos</button>
+
+</section>
+
+<section class="section" id="motos">
+
+<h2>Nos motos</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="card-content">
+<div class="card-content">
+<img src="moto1.jpg">
+<h3>Scooter City</h3>
+<p>Parfait pour la ville</p>
+<p class="price">150 MAD / jour</p>
+<button class="btn">Louer</button>
+</div>
+</div>
+
+<div class="card">
+<img src="moto2.jpg">
+<div class="card-content">
+<h3>Moto Sport</h3>
+<p>Puissance et vitesse</p>
+<p class="price">180 MAD / jour</p>
+<button class="btn">Louer</button>
+</div>
+</div>
+
+<div class="card">
+<img src="moto3.jpg">
+<div class="card-content">
+<h3>Moto Électrique</h3>
+<p>Silencieuse et écologique</p>
+<p class="price">120 MAD / jour</p>
+<button class="btn">Louer</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="about">
+
+<h2>À propos</h2>
+
+<p>
+Ouazzani Bikers est un service de location de motos basé à Fès, Maroc.
+Nous proposons des motos fiables pour explorer la ville facilement
+et profiter de chaque trajet.
+</p>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Contact</h2>
+
+<p>Téléphone: +212 661085928</p>
+<p>Email: contact@ouazzanibikers.com</p>
+<p>Ville: Fès, Maroc</p>
+
+<button class="btn">WhatsApp</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ouazzani Bikers - Tous droits réservés</p>
+
+</footer>
+
+</body>
+</html>
